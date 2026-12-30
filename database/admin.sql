@@ -1,0 +1,14 @@
+USE suwasewana;
+
+ALTER TABLE services
+ADD photo VARCHAR(120) NULL;
+
+ALTER TABLE bookings
+ADD photo VARCHAR(120) NULL;
+
+CREATE TABLE images (
+    filename VARCHAR(120) PRIMARY KEY,
+    mime VARCHAR(30) NOT NULL,
+    content MEDIUMBLOB NOT NULL,
+    is_public BOOLEAN NOT NULL DEFAULT FALSE
+) ENGINE = InnoDB;

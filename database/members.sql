@@ -1,0 +1,8 @@
+USE suwasewana;
+
+ALTER TABLE slots
+ADD published BOOLEAN NOT NULL DEFAULT TRUE;
+
+ALTER TABLE users
+ADD phone VARCHAR(24) NULL,
+ADD address VARCHAR(255) NULL;

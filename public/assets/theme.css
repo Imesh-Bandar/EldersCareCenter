@@ -1,0 +1,44 @@
+/* Shared local type and palette for the public site and workspaces. */
+@font-face {
+    font-family: Manrope;
+    src: url(manrope.woff2) format('woff2');
+    font-weight: 200 800;
+    font-display: swap;
+}
+@font-face {
+    font-family: Fraunces;
+    src: url(fraunces.woff2) format('woff2');
+    font-weight: 100 900;
+    font-display: swap;
+}
+:root {
+    --ink: #211d3f;
+    --paper: #f9f8f5;
+    --purple: #6241da;
+    --mist: #e7e2ff;
+    --lime: #e0fa93;
+    --line: #e6e3ed;
+    --muted: #67637b;
+    --bud: white;
+    --display: Fraunces, Georgia, serif;
+    --sans: Manrope, Arial, sans-serif;
+}
+* {
+    box-sizing: border-box;
+}
+:focus-visible {
+    outline: 3px solid #b183fc;
+    outline-offset: 3px;
+}
+.mark {
+    width: 38px;
+    height: 38px;
+    flex: none;
+    color: var(--purple);
+}
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
